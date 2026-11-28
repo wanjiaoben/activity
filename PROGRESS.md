@@ -11,3 +11,5 @@ T0706-24 WAN 宪法 v1.5 已同步到 CLAUDE.md；新增域名/API入口切换�
 T0707-14 WAN 宪法 v1.6 已同步到 CLAUDE.md，FREEZE.md 冻结区同步到仓库根目录；新增冻结区、任务三分类、CC 交付六栏规则。
 ACT-0821-01 activity 新增英文 /en/when-to-book/ GEO 页，补 Article/HowTo/FAQPage JSON-LD、sitemap、llms 与英文首页入口。
 BRAND-0821-01 activity 新增 Okinawa Private Tour brand 单源目录，包含 logo PNG 资产、tokens.css、README 与 demo 页，不改现有页面入口。
+
+HB-443（2026-11-28，B内容）：仅将公司成立年份改2015，英文established in 2015；个人2009到冲绳经历保留。精确文字/JSON-LD替换，其余字节守恒，支付/权益/预授权零影响。Wan已在交接E明确批准按原纯文字流程直接上线。
