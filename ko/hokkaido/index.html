@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>홋카이도 스키 레슨 &amp; 전용 차량</title>
+    <link rel="canonical" href="https://activity.nice.okinawa/ko/hokkaido/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://activity.nice.okinawa/hokkaido/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://activity.nice.okinawa/zh-TW/hokkaido/" />
+    <link rel="alternate" hreflang="en" href="https://activity.nice.okinawa/en/hokkaido/" />
+    <link rel="alternate" hreflang="ko" href="https://activity.nice.okinawa/ko/hokkaido/" />
+    <link rel="alternate" hreflang="x-default" href="https://activity.nice.okinawa/hokkaido/" />
+    <meta name="description" content="다섯 곳의 스키장 · 영어 / 중국어 강습 · 스키 레슨과 전용 차량을 한 번에 준비해 드립니다." />
+    <meta property="og:site_name" content="nice.okinawa" />
+    <meta property="og:title" content="홋카이도 스키 레슨 &amp; 전용 차량" />
+    <meta property="og:description" content="다섯 곳의 스키장 · 영어 / 중국어 강습 · 스키 레슨과 전용 차량을 한 번에 준비해 드립니다." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://activity.nice.okinawa/ko/hokkaido/" />
+    <meta property="og:image" content="https://activity.nice.okinawa/images/hokkaido/ski-01.jpg" />
+    <style>
+      :root {
+        --ink: #16324a;
+        --ink-soft: #47617a;
+        --bg: #f2f7fb;
+        --card: #ffffff;
+        --line: #d9e7f2;
+        --blue: #0b5fa5;
+        --blue-deep: #083d6e;
+        --blue-soft: #e3f0fa;
+        --accent: #d92b2b;
+        --accent-soft: #fdecec;
+        --gold: #b97e10;
+        --shadow: 0 6px 24px rgba(8, 61, 110, .10);
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ink: #e8f2fa;
+          --ink-soft: #a9c3d8;
+          --bg: #0a1c2e;
+          --card: #102a42;
+          --line: #24455f;
+          --blue: #4aa3e8;
+          --blue-deep: #7cc0f5;
+          --blue-soft: #173a58;
+          --accent: #ff7a6b;
+          --accent-soft: #3d2126;
+          --gold: #e5b95c;
+          --shadow: 0 6px 24px rgba(0, 0, 0, .35);
+          color-scheme: dark;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+        line-height: 1.65;
+        -webkit-text-size-adjust: 100%;
+      }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px 56px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          linear-gradient(180deg, rgba(5, 30, 54, .58) 0%, rgba(5, 30, 54, .34) 46%, rgba(5, 30, 54, .82) 100%),
+          url("/images/hokkaido/ski-01.jpg") center 42% / cover no-repeat;
+        color: #fff;
+        padding: 92px 20px 76px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero .brand { font-size: 13px; letter-spacing: .18em; opacity: .9; margin: 0 0 14px; text-shadow: 0 1px 8px rgba(0, 0, 0, .45); }
+      .hero h1 { font-size: 44px; line-height: 1.2; margin: 0 0 6px; font-weight: 800; text-shadow: 0 2px 18px rgba(0, 0, 0, .5); }
+      .hero .sub { font-size: 15px; opacity: .96; margin: 14px auto 0; max-width: 560px; text-shadow: 0 1px 10px rgba(0, 0, 0, .55); }
+      .hero .season {
+        display: inline-block; margin-top: 18px;
+        background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.45);
+        border-radius: 999px; padding: 5px 16px; font-size: 14px; font-weight: 600;
+      }
+      .hero .cta-row { margin-top: 22px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+      .hero .cta-row a {
+        display: inline-flex; align-items: center; min-height: 44px;
+        padding: 10px 22px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 15px;
+      }
+      .cta-main { background: #fff; color: #0b5fa5; }
+      .cta-sub { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.8); }
+
+      /* ---------- Sections ---------- */
+      section { margin-top: 44px; }
+      .eyebrow { font-size: 12.5px; letter-spacing: .22em; color: var(--blue); font-weight: 700; text-transform: uppercase; margin: 0 0 4px; }
+      h2 { font-size: 26px; margin: 0 0 6px; line-height: 1.3; }
+      .lead { color: var(--ink-soft); font-size: 15px; margin: 6px 0 18px; max-width: 640px; }
+
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+      .card {
+        background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+        padding: 18px; box-shadow: var(--shadow);
+      }
+      .card .ico { font-size: 28px; line-height: 1; }
+      .card h3 { font-size: 16.5px; margin: 10px 0 4px; }
+      .card p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+
+      /* ---------- Resorts ---------- */
+      .resorts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+      .resort {
+        background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+        padding: 4px 12px 16px; text-align: center; box-shadow: var(--shadow); overflow: hidden;
+      }
+      .resort img {
+        display: block; width: calc(100% + 24px); margin: 0 -12px;
+        height: 118px; object-fit: cover;
+      }
+      .resort .cn { font-size: 17px; font-weight: 800; color: var(--blue-deep); margin-top: 14px; }
+      .resort .tag { font-size: 12.5px; color: var(--ink-soft); margin-top: 6px; }
+
+      /* ---------- Price cards ---------- */
+      .b2b-note {
+        background: var(--blue-soft); border: 1px solid var(--line); border-radius: 12px;
+        padding: 12px 16px; font-size: 14px; margin-bottom: 16px;
+      }
+      .b2b-note strong { color: var(--blue-deep); }
+      .price-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+        overflow: hidden; box-shadow: var(--shadow); margin-bottom: 16px;
+      }
+      .price-head {
+        display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px;
+        padding: 14px 18px; color: #fff;
+      }
+      .price-head .name { font-size: 21px; font-weight: 800; }
+      .price-head .dates { font-size: 14.5px; font-weight: 600; opacity: .95; }
+      .head-peak { background: linear-gradient(120deg, #c22424, #e0342c); }
+      .head-high { background: linear-gradient(120deg, #a01d1d, #c92e26); }
+      .head-low  { background: linear-gradient(120deg, #083d6e, #0b5fa5); }
+      .price-rows { padding: 6px 18px 12px; }
+      .prow {
+        display: flex; align-items: center; gap: 10px;
+        padding: 12px 0; border-bottom: 1px dashed var(--line);
+      }
+      .prow:last-child { border-bottom: none; }
+      .prow .course { flex: 1 1 auto; min-width: 0; }
+      .prow .course .cname { font-size: 16.5px; font-weight: 700; }
+      .prow .course .ctime { font-size: 13px; color: var(--ink-soft); }
+      .prow .price { font-size: 24px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+      .prow .price small { font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+      .price-notes { list-style: none; margin: 14px 0 0; padding: 0; font-size: 14.5px; }
+      .price-notes li { padding: 5px 0 5px 22px; position: relative; }
+      .price-notes li::before { content: "●"; position: absolute; left: 2px; font-size: 10px; top: 10px; color: var(--blue); }
+      .price-notes .hot { color: var(--accent); font-weight: 700; }
+
+      /* ---------- Car ---------- */
+      .car-photo {
+        display: block; width: 100%; height: 250px; object-fit: cover;
+        border: 1px solid var(--line); border-radius: 14px;
+        box-shadow: var(--shadow); margin-bottom: 12px;
+      }
+      .car-banner {
+        background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+        box-shadow: var(--shadow); padding: 20px; margin-bottom: 12px;
+        display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap;
+      }
+      .car-banner .big { font-size: 40px; line-height: 1; }
+      .car-banner .txt { flex: 1 1 260px; }
+      .car-banner h3 { margin: 0 0 4px; font-size: 18px; }
+      .car-banner p { margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+      .ask {
+        display: inline-block; margin-top: 14px; background: var(--accent-soft);
+        color: var(--accent); font-weight: 700; font-size: 14.5px;
+        border-radius: 999px; padding: 6px 16px;
+      }
+
+      /* ---------- Steps ---------- */
+      .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; counter-reset: step; }
+      .step { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); }
+      .step .num {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 30px; height: 30px; border-radius: 50%;
+        background: var(--blue); color: #fff; font-weight: 800; font-size: 15px;
+      }
+      .step h3 { font-size: 16px; margin: 10px 0 4px; }
+      .step p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+
+      /* ---------- Contact ---------- */
+      .contact {
+        background: var(--card); border: 2px dashed var(--line); border-radius: 14px;
+        padding: 28px 20px; text-align: center;
+      }
+      .contact .ph { font-size: 19px; font-weight: 800; color: var(--blue-deep); }
+      .contact p { color: var(--ink-soft); font-size: 14.5px; margin: 8px 0 0; }
+
+      footer { margin-top: 48px; text-align: center; color: var(--ink-soft); font-size: 13px; }
+      footer .series { letter-spacing: .14em; font-weight: 600; }
+
+      .story p { margin: 0 0 12px; font-size: 15.5px; line-height: 1.9; color: var(--ink); }
+      .story p:last-child { margin-bottom: 0; }
+      .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
+      .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); box-shadow: var(--shadow); }
+      .gallery-cap { font-size: 13px; color: var(--ink-soft); margin: 8px 0 0; }
+      @media (max-width: 560px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+      .lang { text-align: center; padding: 10px 12px 0; font-size: 13.5px; }
+      .lang a { color: var(--blue); text-decoration: none; margin: 0 8px; font-weight: 600; }
+      .lang a[aria-current="true"] { color: var(--ink); text-decoration: underline; }
+      .plain { list-style: none; margin: 0; padding: 0; font-size: 14.5px; }
+      .plain li { padding: 6px 0 6px 22px; position: relative; color: var(--ink); }
+      .plain li::before { content: "●"; position: absolute; left: 2px; font-size: 10px; top: 11px; color: var(--blue); }
+      .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+      .contact .btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 4px; }
+      .contact .btns a {
+        display: inline-flex; align-items: center; min-height: 44px; padding: 10px 22px;
+        border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 15px;
+      }
+      .btn-wa { background: #1faa59; color: #fff; }
+      .btn-mail { background: var(--blue); color: #fff; }
+      @media (max-width: 480px) {
+        .hero h1 { font-size: 33px; }
+        .prow .price { font-size: 21px; }
+        h2 { font-size: 23px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="hero">
+      <p class="brand">홋카이도 · 일본</p>
+      <h1>홋카이도 스키</h1>
+      <p class="sub">다섯 곳의 스키장 · 영어 / 중국어 강습 · 스키 레슨과 전용 차량을 한 번에 준비해 드립니다.</p>
+      <span class="season">⛷️ 2026–27 시즌</span>
+      <div class="cta-row">
+        <a class="cta-main" href="#lessons">스키 레슨 보기</a>
+        <a class="cta-sub" href="#car">홋카이도 전용 차량</a>
+        <a class="cta-sub" href="#contact">문의하기</a>
+      </div>
+    </header>
+
+    <nav class="lang" aria-label="Language">
+      <a href="/hokkaido/" data-l="zh-CN">简体中文</a>
+      <a href="/zh-TW/hokkaido/" data-l="zh-TW">繁體中文</a>
+      <a href="/en/hokkaido/" data-l="en">English</a>
+      <a href="/ko/hokkaido/" data-l="ko" aria-current="true">한국어</a>
+    </nav>
+
+    <div class="wrap">
+
+      <!-- 我们的优势 -->
+      <section>
+        <p class="eyebrow">우리의 강점</p>
+        <h2>저희를 선택하는 이유</h2>
+        <div class="grid">
+          <div class="card">
+            <div class="ico">🗣️</div>
+            <h3>영어 · 중국어 강사</h3>
+            <p>강습은 영어 또는 중국어로 진행됩니다. 동작의 핵심을 이해하기 쉽게 알려 드리니, 처음 슬로프에 서는 분도 안심하세요.</p>
+          </div>
+          <div class="card">
+            <div class="ico">🏔️</div>
+            <h3>다섯 곳의 스키장</h3>
+            <p>니세코, 후라노, 삿포로 국제 스키장, 호시노 리조트, 오타루 — 일정과 설질에 맞춰 함께 골라 드립니다.</p>
+          </div>
+          <div class="card">
+            <div class="ico">👥</div>
+            <h3>프라이빗 레슨</h3>
+            <p>요금은 1–2명 기준입니다. 1:1 또는 1:2로, 고객님의 속도에 맞춰 진행합니다.</p>
+          </div>
+          <div class="card">
+            <div class="ico">🚐</div>
+            <h3>레슨과 차량을 한 곳에서</h3>
+            <p>스키장과 공항 픽업·드롭오프도 함께 준비해 드리니, 교통편을 따로 알아보실 필요가 없습니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 我们的故事 -->
+      <section id="story">
+        <p class="eyebrow">우리 이야기</p>
+        <h2>여름은 바다에서, 겨울은 눈 위에서</h2>
+        <div class="card story">
+          <p>일 년을 두 계절로 살아가는 사람들이 있습니다.</p>
+          <p>여름이면 오키나와의 바다에서 다이빙을 가르치고 스노클링을 안내합니다. 산호를 보고, 바다거북을 기다리며, 처음 물에 들어가는 분께 숨을 천천히 쉬는 법을 알려 드립니다.</p>
+          <p>바닷물이 차가워지면 오리발을 정리하고 북쪽으로 향합니다. 겨울이 되면 같은 사람들이 홋카이도의 파우더 스노우 위, 니세코와 후라노의 슬로프 옆에서 처음 스키나 스노보드를 타는 분께 중심 잡는 법을 알려 드립니다.</p>
+          <p>바다와 눈은 멀리 떨어져 보이지만, 가르치는 것은 같습니다. 겁내지 말고, 천천히, 몸이 기억할 거예요.</p>
+          <p>그래서 저희 스키 강사는 영어와 중국어로 가르치고, 초보자와 어린이, 가족 단위로 오신 분들도 편하게 배우실 수 있도록 도와드립니다. 여름 내내 바닷가에서 똑같이 긴장한 분들과 함께했기 때문입니다.</p>
+          <p>오키나와 다이빙에서 홋카이도 스키까지 — 스키, 스노보드, 프라이빗 레슨, 스키장 전용 차량을 한 번에 준비해 드립니다.</p>
+        </div>
+      </section>
+
+      <!-- 商品一：滑雪课程 -->
+      <section id="lessons">
+        <p class="eyebrow">서비스 1</p>
+        <h2>스키 레슨</h2>
+        <p class="lead">강습은 영어 또는 중국어로 진행됩니다. 종일 레슨, 반일 레슨, 또는 강사가 함께 타며 안내하는 가이딩 중에서 고르실 수 있습니다. 아래 스키장에서 가능합니다.</p>
+
+        <div class="resorts">
+          <div class="resort">
+            <div class="cn">니세코</div>
+            <div class="tag">세계적인 파우더 스노우</div>
+          </div>
+          <div class="resort">
+            <div class="cn">후라노</div>
+            <div class="tag">긴 슬로프 · 중급자에게 추천</div>
+          </div>
+          <div class="resort">
+            <div class="cn">삿포로 국제 스키장</div>
+            <div class="tag">삿포로 시내에서 가까움</div>
+          </div>
+          <div class="resort">
+            <div class="cn">호시노 리조트</div>
+            <div class="tag">리조트 올인원</div>
+          </div>
+          <div class="resort">
+            <div class="cn">오타루</div>
+            <div class="tag">스키 + 오타루 관광</div>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <img src="/images/hokkaido/ski-02.jpg" alt="정상과 슬로프" loading="lazy" />
+          <img src="/images/hokkaido/ski-03.jpg" alt="맑은 날의 슬로프와 곤돌라" loading="lazy" />
+          <img src="/images/hokkaido/ski-04.jpg" alt="슬로프 끝에 보이는 요테이산" loading="lazy" />
+          <img src="/images/hokkaido/ski-05.jpg" alt="스키장 슬로프 전경" loading="lazy" />
+          <img src="/images/hokkaido/ski-06.jpg" alt="정상에서 바라본 호수" loading="lazy" />
+          <img src="/images/hokkaido/ski-07.jpg" alt="나무 사이의 파우더 스노우" loading="lazy" />
+        </div>
+        <p class="gallery-cap">강사가 직접 찍은 사진 · 홋카이도의 슬로프와 요테이산</p>
+      </section>
+
+      <!-- 课程价格 -->
+      <section>
+        <p class="eyebrow">요금표</p>
+        <h2>레슨 요금 (2026–27 시즌 · 일본 엔)</h2>
+
+        <div class="price-card">
+          <div class="price-head head-peak">
+            <span class="name">특별 성수기</span>
+            <span class="dates">12월 18일 – 12월 31일, 설 연휴 전후 5일 (2027년 2월 1일 – 2월 11일)</span>
+          </div>
+          <div class="price-rows">
+            <div class="prow">
+              <div class="course">
+                <div class="cname">종일 레슨</div>
+                <div class="ctime">6시간 (강습 5시간 + 휴식 1시간)</div>
+              </div>
+              <div class="price">92,000 <small>엔</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">반일 레슨</div>
+                <div class="ctime">3시간</div>
+              </div>
+              <div class="price">62,000 <small>엔</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">가이딩</div>
+                <div class="ctime">6시간</div>
+              </div>
+              <div class="price">92,000 <small>엔</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-head head-high">
+            <span class="name">성수기</span>
+            <span class="dates">12월 15일 – 2월 28일</span>
+          </div>
+          <div class="price-rows">
+            <div class="prow">
+              <div class="course">
+                <div class="cname">종일 레슨</div>
+                <div class="ctime">6시간 (강습 5시간 + 휴식 1시간)</div>
+              </div>
+              <div class="price">87,000 <small>엔</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">반일 레슨</div>
+                <div class="ctime">3시간</div>
+              </div>
+              <div class="price">62,000 <small>엔</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">가이딩</div>
+                <div class="ctime">6시간</div>
+              </div>
+              <div class="price">87,000 <small>엔</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-head head-low">
+            <span class="name">비수기</span>
+            <span class="dates">3월 1일 – 시즌 종료</span>
+          </div>
+          <div class="price-rows">
+            <div class="prow">
+              <div class="course">
+                <div class="cname">종일 레슨</div>
+                <div class="ctime">6시간 (강습 5시간 + 휴식 1시간)</div>
+              </div>
+              <div class="price">77,000 <small>엔</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">반일 레슨</div>
+                <div class="ctime">3시간</div>
+              </div>
+              <div class="price">57,000 <small>엔</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">가이딩</div>
+                <div class="ctime">6시간</div>
+              </div>
+              <div class="price">77,000 <small>엔</small></div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="price-notes">
+          <li>위 요금은 <span class="hot">1–2명</span> 기준입니다.</li>
+          <li>1명 추가 시 <span class="hot">5,000엔</span>이 추가됩니다.</li>
+          <li>위 요금은 강사료입니다. 리프트권, 장비 대여, 보험, 식사, 교통비는 포함되지 않습니다.</li>
+          <li>장비는 스키장에서 대여하시는 것을 권해 드립니다. 원하시면 강사가 별도로 준비를 도와드릴 수 있으며, 비용은 별도입니다.</li>
+          <li>스키와 스노보드 모두 가능합니다.</li>
+          <li>가이딩: 강사가 함께 타며 슬로프를 안내해 드립니다. 강습은 포함되지 않습니다.</li>
+        </ul>
+      </section>
+
+      <!-- 参加条件 -->
+      <section>
+        <p class="eyebrow">참가 조건</p>
+        <h2>참가 조건 안내</h2>
+        <div class="card">
+          <ul class="plain">
+            <li>죄송하지만 만 3세 미만은 받지 않습니다.</li>
+            <li>만 6세 미만은 보호자가 함께하시거나, 가까이에서 바로 연락이 닿아야 합니다.</li>
+            <li>연령 상한은 없습니다. 스키를 타기에 무리가 없는 건강 상태면 됩니다.</li>
+            <li>나이는 레슨 당일 기준입니다.</li>
+            <li>집합 장소는 숙소와 스키장에 맞춰 상의하여 정합니다.</li>
+            <li>예약 마감일은 따로 없습니다. 급한 예약도 최선을 다해 준비해 드리지만, 성수기에는 강사 일정이 이미 찼을 수 있습니다.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 付款与取消 -->
+      <section id="terms">
+        <p class="eyebrow">결제 및 취소</p>
+        <h2>결제 방법과 취소 규정</h2>
+        <div class="two">
+          <div class="card">
+            <h3>결제 방법</h3>
+            <ul class="plain">
+              <li>예약 시 신용카드로 가승인(홀드)을 진행합니다. 한도만 잡아 둘 뿐, 결제되지 않습니다. 가승인이 완료된 뒤 강사 일정을 확정해 드립니다.</li>
+              <li>레슨 요금은 당일 강사에게 일본 엔 현금으로 직접 지불하시면 됩니다.</li>
+              <li>레슨이 끝난 당일 가승인을 해제해 드립니다.</li>
+              <li>레슨 28일 이전에 예약하시는 경우, 먼저 요청을 접수해 두고 레슨 28일 전부터 가승인 링크를 보내 드립니다. 링크를 받으신 후 48시간 이내에 완료해 주세요. 완료되면 예약이 확정됩니다.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>취소 규정</h3>
+            <ul class="plain">
+              <li>레슨 25일 전까지 취소: 무료.</li>
+              <li>레슨 24일 전부터 11일 전까지 취소: 레슨 요금의 50%.</li>
+              <li>레슨 10일 전부터 당일까지 취소 또는 노쇼: 레슨 요금의 100%.</li>
+              <li>취소 수수료는 가승인 금액에서 차감됩니다.</li>
+              <li>시설 문제나 날씨로 모든 리프트가 운행하지 않는 경우: 요금이 발생하지 않으며, 가승인은 전액 해제해 드립니다.</li>
+              <li>날씨가 좋지 않아도 운행하는 리프트가 한 대라도 있는 경우: 레슨은 예정대로 진행되며, 취소 시 위 규정이 적용됩니다.</li>
+              <li>강사 사정으로 당일 레슨을 진행할 수 없고 대체 강사도 없는 경우: 요금이 발생하지 않습니다. 죄송하지만 항공권, 숙박 등 그 밖의 비용은 보상 대상에 포함되지 않습니다.</li>
+              <li>질병, 항공편 결항 등 개인 사정의 경우에도 위 취소 규정이 적용되므로, 여행자 보험 가입을 권해 드립니다.</li>
+              <li>날짜 변경은 취소 후 새로 예약하는 것으로 처리됩니다.</li>
+              <li>늦게 도착하셔도 레슨 종료 시간은 연장되지 않습니다.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 商品二：包车 -->
+      <section id="car">
+        <p class="eyebrow">서비스 2</p>
+        <h2>홋카이도 전용 차량</h2>
+        <p class="lead">스키 여행에서 가장 번거로운 것이 이동입니다. 전용 차량이면 픽업·드롭오프와 관광을 한 번에 해결하고, 짐과 장비도 함께 실을 수 있습니다.</p>
+
+        <div class="car-banner">
+          <div class="big">🚐</div>
+          <div class="txt">
+            <h3>일정에 맞춘 맞춤 차량</h3>
+            <p>차량 요금은 날짜, 경로, 차종에 따라 달라지므로 정해진 요금표가 없습니다. 일정을 보내 주시면 확인 후 견적을 드립니다.</p>
+            <span class="ask">일정별 견적 · 문의 환영</span>
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <div class="ico">🎿</div>
+            <h3>스키장 픽업·드롭오프</h3>
+            <p>호텔 ↔ 니세코, 후라노, 삿포로 국제 스키장, 호시노 리조트, 오타루 각 스키장 왕복 픽업·드롭오프.</p>
+          </div>
+          <div class="card">
+            <div class="ico">✈️</div>
+            <h3>공항 픽업·드롭오프</h3>
+            <p>신치토세 공항 픽업 / 드롭오프. 호텔이나 스키장까지 바로 모셔다 드리니, 짐을 들고 전철을 갈아타실 필요가 없습니다.</p>
+          </div>
+          <div class="card">
+            <div class="ico">🗺️</div>
+            <h3>당일 투어 차량</h3>
+            <p>삿포로, 오타루, 후라노 등 당일 왕복. 보고 싶은 곳에 맞춰 경로를 짜 드립니다.</p>
+          </div>
+          <div class="card">
+            <div class="ico">🧳</div>
+            <h3>여러 날 투어 차량</h3>
+            <p>스키와 관광을 함께하는 여러 날 일정. 호텔을 옮겨도 같은 차량이 끝까지 함께합니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 预订流程 -->
+      <section>
+        <p class="eyebrow">예약 절차</p>
+        <h2>예약은 세 단계로</h2>
+        <div class="steps">
+          <div class="step">
+            <span class="num">1</span>
+            <h3>일정을 알려 주세요</h3>
+            <p>희망 날짜, 스키장, 인원, 각 참가자의 나이와 실력, 스키인지 스노보드인지, 그리고 차량이 필요한지 알려 주세요.</p>
+          </div>
+          <div class="step">
+            <span class="num">2</span>
+            <h3>가능 여부와 요금 확인</h3>
+            <p>강사 일정과 차량을 확인한 뒤, 레슨 계획과 최종 금액을 회신해 드립니다.</p>
+          </div>
+          <div class="step">
+            <span class="num">3</span>
+            <h3>확정 안내를 받으면 완료</h3>
+            <p>내용에 이상이 없으면 신용카드로 가승인을 진행해 주세요(한도만 잡아 두며 결제되지 않습니다). 가승인이 완료되면 강사를 확정하고, 집합 장소와 유의 사항을 안내해 드립니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 联系我们 -->
+      <section id="contact">
+        <p class="eyebrow">연락처</p>
+        <h2>문의하기</h2>
+        <div class="contact">
+          <div class="btns">
+            <a class="btn-wa" href="https://wa.me/817089523968">WhatsApp으로 문의</a>
+            <a class="btn-mail" href="mailto:info@nice.okinawa">info@nice.okinawa</a>
+          </div>
+          <p>희망 날짜, 스키장, 인원, 각 참가자의 나이와 실력, 스키인지 스노보드인지, 차량이 필요한지 알려 주세요.</p>
+        </div>
+      </section>
+
+      <footer>
+        <p><a href="/ko/">액티비티 홈으로</a></p>
+        <p class="series">홋카이도 스키 · 2026–27 시즌</p>
+        <p>레슨의 최종 금액은 확정 안내에 기재된 금액을 기준으로 합니다. 차량 요금은 일정별로 견적을 드립니다.</p>
+        <p>예약 대행 및 영어 · 중국어 지원: CATALINA JAPAN K.K. (오키나와 나하)</p>
+        <p>스키 레슨은 제휴 현지 강사가, 전용 차량은 제휴 차량 회사가 제공합니다.</p>
+        <p>사진: 제휴 강사 촬영 및 제공</p>
+      </footer>
+
+    </div>
+  </body>
+</html>
