@@ -13,3 +13,5 @@ ACT-0821-01 activity 新增英文 /en/when-to-book/ GEO 页，补 Article/HowTo/
 BRAND-0821-01 activity 新增 Okinawa Private Tour brand 单源目录，包含 logo PNG 资产、tokens.css、README 与 demo 页，不改现有页面入口。
 
 HB-443（2026-11-28，B内容）：仅将公司成立年份改2015，英文established in 2015；个人2009到冲绳经历保留。精确文字/JSON-LD替换，其余字节守恒，支付/权益/预授权零影响。Wan已在交接E明确批准按原纯文字流程直接上线。
+
+HB-496（2026-12-01，B内容）：新增北海道滑雪简繁英韩静态页面及四语首页入口，复用原稿7张照片，按12:27韩文定稿16条及年龄修订，补SEO/站点地图。预览待Wan验收，未上线；支付、权益、学习记录及预授权程序均未改。

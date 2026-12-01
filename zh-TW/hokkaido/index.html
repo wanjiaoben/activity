@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>北海道滑雪課程 &amp; 包車</title>
+    <link rel="canonical" href="https://activity.nice.okinawa/zh-TW/hokkaido/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://activity.nice.okinawa/hokkaido/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://activity.nice.okinawa/zh-TW/hokkaido/" />
+    <link rel="alternate" hreflang="en" href="https://activity.nice.okinawa/en/hokkaido/" />
+    <link rel="alternate" hreflang="ko" href="https://activity.nice.okinawa/ko/hokkaido/" />
+    <link rel="alternate" hreflang="x-default" href="https://activity.nice.okinawa/hokkaido/" />
+    <meta name="description" content="五大雪場 · 中文 / 英文教練授課 · 滑雪課程與北海道包車，一次安排好。" />
+    <meta property="og:site_name" content="nice.okinawa" />
+    <meta property="og:title" content="北海道滑雪課程 &amp; 包車" />
+    <meta property="og:description" content="五大雪場 · 中文 / 英文教練授課 · 滑雪課程與北海道包車，一次安排好。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://activity.nice.okinawa/zh-TW/hokkaido/" />
+    <meta property="og:image" content="https://activity.nice.okinawa/images/hokkaido/ski-01.jpg" />
+    <style>
+      :root {
+        --ink: #16324a;
+        --ink-soft: #47617a;
+        --bg: #f2f7fb;
+        --card: #ffffff;
+        --line: #d9e7f2;
+        --blue: #0b5fa5;
+        --blue-deep: #083d6e;
+        --blue-soft: #e3f0fa;
+        --accent: #d92b2b;
+        --accent-soft: #fdecec;
+        --gold: #b97e10;
+        --shadow: 0 6px 24px rgba(8, 61, 110, .10);
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ink: #e8f2fa;
+          --ink-soft: #a9c3d8;
+          --bg: #0a1c2e;
+          --card: #102a42;
+          --line: #24455f;
+          --blue: #4aa3e8;
+          --blue-deep: #7cc0f5;
+          --blue-soft: #173a58;
+          --accent: #ff7a6b;
+          --accent-soft: #3d2126;
+          --gold: #e5b95c;
+          --shadow: 0 6px 24px rgba(0, 0, 0, .35);
+          color-scheme: dark;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+        line-height: 1.65;
+        -webkit-text-size-adjust: 100%;
+      }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px 56px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          linear-gradient(180deg, rgba(5, 30, 54, .58) 0%, rgba(5, 30, 54, .34) 46%, rgba(5, 30, 54, .82) 100%),
+          url("/images/hokkaido/ski-01.jpg") center 42% / cover no-repeat;
+        color: #fff;
+        padding: 92px 20px 76px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero .brand { font-size: 13px; letter-spacing: .18em; opacity: .9; margin: 0 0 14px; text-shadow: 0 1px 8px rgba(0, 0, 0, .45); }
+      .hero h1 { font-size: 44px; line-height: 1.2; margin: 0 0 6px; font-weight: 800; text-shadow: 0 2px 18px rgba(0, 0, 0, .5); }
+      .hero .sub { font-size: 15px; opacity: .96; margin: 14px auto 0; max-width: 560px; text-shadow: 0 1px 10px rgba(0, 0, 0, .55); }
+      .hero .season {
+        display: inline-block; margin-top: 18px;
+        background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.45);
+        border-radius: 999px; padding: 5px 16px; font-size: 14px; font-weight: 600;
+      }
+      .hero .cta-row { margin-top: 22px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+      .hero .cta-row a {
+        display: inline-flex; align-items: center; min-height: 44px;
+        padding: 10px 22px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 15px;
+      }
+      .cta-main { background: #fff; color: #0b5fa5; }
+      .cta-sub { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.8); }
+
+      /* ---------- Sections ---------- */
+      section { margin-top: 44px; }
+      .eyebrow { font-size: 12.5px; letter-spacing: .22em; color: var(--blue); font-weight: 700; text-transform: uppercase; margin: 0 0 4px; }
+      h2 { font-size: 26px; margin: 0 0 6px; line-height: 1.3; }
+      .lead { color: var(--ink-soft); font-size: 15px; margin: 6px 0 18px; max-width: 640px; }
+
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+      .card {
+        background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+        padding: 18px; box-shadow: var(--shadow);
+      }
+      .card .ico { font-size: 28px; line-height: 1; }
+      .card h3 { font-size: 16.5px; margin: 10px 0 4px; }
+      .card p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+
+      /* ---------- Resorts ---------- */
+      .resorts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+      .resort {
+        background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+        padding: 4px 12px 16px; text-align: center; box-shadow: var(--shadow); overflow: hidden;
+      }
+      .resort img {
+        display: block; width: calc(100% + 24px); margin: 0 -12px;
+        height: 118px; object-fit: cover;
+      }
+      .resort .cn { font-size: 17px; font-weight: 800; color: var(--blue-deep); margin-top: 14px; }
+      .resort .tag { font-size: 12.5px; color: var(--ink-soft); margin-top: 6px; }
+
+      /* ---------- Price cards ---------- */
+      .b2b-note {
+        background: var(--blue-soft); border: 1px solid var(--line); border-radius: 12px;
+        padding: 12px 16px; font-size: 14px; margin-bottom: 16px;
+      }
+      .b2b-note strong { color: var(--blue-deep); }
+      .price-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+        overflow: hidden; box-shadow: var(--shadow); margin-bottom: 16px;
+      }
+      .price-head {
+        display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px;
+        padding: 14px 18px; color: #fff;
+      }
+      .price-head .name { font-size: 21px; font-weight: 800; }
+      .price-head .dates { font-size: 14.5px; font-weight: 600; opacity: .95; }
+      .head-peak { background: linear-gradient(120deg, #c22424, #e0342c); }
+      .head-high { background: linear-gradient(120deg, #a01d1d, #c92e26); }
+      .head-low  { background: linear-gradient(120deg, #083d6e, #0b5fa5); }
+      .price-rows { padding: 6px 18px 12px; }
+      .prow {
+        display: flex; align-items: center; gap: 10px;
+        padding: 12px 0; border-bottom: 1px dashed var(--line);
+      }
+      .prow:last-child { border-bottom: none; }
+      .prow .course { flex: 1 1 auto; min-width: 0; }
+      .prow .course .cname { font-size: 16.5px; font-weight: 700; }
+      .prow .course .ctime { font-size: 13px; color: var(--ink-soft); }
+      .prow .price { font-size: 24px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+      .prow .price small { font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+      .price-notes { list-style: none; margin: 14px 0 0; padding: 0; font-size: 14.5px; }
+      .price-notes li { padding: 5px 0 5px 22px; position: relative; }
+      .price-notes li::before { content: "●"; position: absolute; left: 2px; font-size: 10px; top: 10px; color: var(--blue); }
+      .price-notes .hot { color: var(--accent); font-weight: 700; }
+
+      /* ---------- Car ---------- */
+      .car-photo {
+        display: block; width: 100%; height: 250px; object-fit: cover;
+        border: 1px solid var(--line); border-radius: 14px;
+        box-shadow: var(--shadow); margin-bottom: 12px;
+      }
+      .car-banner {
+        background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+        box-shadow: var(--shadow); padding: 20px; margin-bottom: 12px;
+        display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap;
+      }
+      .car-banner .big { font-size: 40px; line-height: 1; }
+      .car-banner .txt { flex: 1 1 260px; }
+      .car-banner h3 { margin: 0 0 4px; font-size: 18px; }
+      .car-banner p { margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+      .ask {
+        display: inline-block; margin-top: 14px; background: var(--accent-soft);
+        color: var(--accent); font-weight: 700; font-size: 14.5px;
+        border-radius: 999px; padding: 6px 16px;
+      }
+
+      /* ---------- Steps ---------- */
+      .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; counter-reset: step; }
+      .step { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); }
+      .step .num {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 30px; height: 30px; border-radius: 50%;
+        background: var(--blue); color: #fff; font-weight: 800; font-size: 15px;
+      }
+      .step h3 { font-size: 16px; margin: 10px 0 4px; }
+      .step p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+
+      /* ---------- Contact ---------- */
+      .contact {
+        background: var(--card); border: 2px dashed var(--line); border-radius: 14px;
+        padding: 28px 20px; text-align: center;
+      }
+      .contact .ph { font-size: 19px; font-weight: 800; color: var(--blue-deep); }
+      .contact p { color: var(--ink-soft); font-size: 14.5px; margin: 8px 0 0; }
+
+      footer { margin-top: 48px; text-align: center; color: var(--ink-soft); font-size: 13px; }
+      footer .series { letter-spacing: .14em; font-weight: 600; }
+
+      .story p { margin: 0 0 12px; font-size: 15.5px; line-height: 1.9; color: var(--ink); }
+      .story p:last-child { margin-bottom: 0; }
+      .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
+      .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); box-shadow: var(--shadow); }
+      .gallery-cap { font-size: 13px; color: var(--ink-soft); margin: 8px 0 0; }
+      @media (max-width: 560px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+      .lang { text-align: center; padding: 10px 12px 0; font-size: 13.5px; }
+      .lang a { color: var(--blue); text-decoration: none; margin: 0 8px; font-weight: 600; }
+      .lang a[aria-current="true"] { color: var(--ink); text-decoration: underline; }
+      .plain { list-style: none; margin: 0; padding: 0; font-size: 14.5px; }
+      .plain li { padding: 6px 0 6px 22px; position: relative; color: var(--ink); }
+      .plain li::before { content: "●"; position: absolute; left: 2px; font-size: 10px; top: 11px; color: var(--blue); }
+      .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+      .contact .btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 4px; }
+      .contact .btns a {
+        display: inline-flex; align-items: center; min-height: 44px; padding: 10px 22px;
+        border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 15px;
+      }
+      .btn-wa { background: #1faa59; color: #fff; }
+      .btn-mail { background: var(--blue); color: #fff; }
+      @media (max-width: 480px) {
+        .hero h1 { font-size: 33px; }
+        .prow .price { font-size: 21px; }
+        h2 { font-size: 23px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="hero">
+      <p class="brand">北海道 · 日本</p>
+      <h1>北海道滑雪</h1>
+      <p class="sub">五大雪場 · 中文 / 英文教練授課 · 滑雪課程與北海道包車，一次安排好。</p>
+      <span class="season">⛷️ 2026–27 雪季</span>
+      <div class="cta-row">
+        <a class="cta-main" href="#lessons">查看滑雪課程</a>
+        <a class="cta-sub" href="#car">北海道包車</a>
+        <a class="cta-sub" href="#contact">聯絡我們</a>
+      </div>
+    </header>
+
+    <nav class="lang" aria-label="Language">
+      <a href="/hokkaido/" data-l="zh-CN">简体中文</a>
+      <a href="/zh-TW/hokkaido/" data-l="zh-TW" aria-current="true">繁體中文</a>
+      <a href="/en/hokkaido/" data-l="en">English</a>
+      <a href="/ko/hokkaido/" data-l="ko">한국어</a>
+    </nav>
+
+    <div class="wrap">
+
+      <!-- 我们的优势 -->
+      <section>
+        <p class="eyebrow">我們的優勢</p>
+        <h2>為什麼選擇我們</h2>
+        <div class="grid">
+          <div class="card">
+            <div class="ico">🗣️</div>
+            <h3>中文 / 英文教練</h3>
+            <p>溝通無障礙，動作要領一次聽懂，第一次上雪道也不慌。</p>
+          </div>
+          <div class="card">
+            <div class="ico">🏔️</div>
+            <h3>五大雪場可選</h3>
+            <p>二世谷、富良野、札幌國際、星野度假村、小樽——按行程和雪況幫你選。</p>
+          </div>
+          <div class="card">
+            <div class="ico">👥</div>
+            <h3>小班私教</h3>
+            <p>課程價格以 1–2 位計，一對一、一對二，進度跟著你走。</p>
+          </div>
+          <div class="card">
+            <div class="ico">🚐</div>
+            <h3>課程 + 包車一站式</h3>
+            <p>雪場接送、機場接送都能一起安排，省去自己查交通的麻煩。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 我们的故事 -->
+      <section id="story">
+        <p class="eyebrow">我們的故事</p>
+        <h2>夏天在海里，冬天在雪上</h2>
+        <div class="card story">
+          <p>有這麼一群人，把一年過成兩個季節。</p>
+          <p>夏天，他們在沖繩的海里教潛水、帶浮潛——看珊瑚，等海龜，教第一次下水的人把呼吸放慢。</p>
+          <p>海水轉涼，他們就收起腳蹼，一路向北。到了冬天，同一群人站在北海道的粉雪上，在二世谷、富良野的雪道邊，教第一次穿上雪板的人把重心放穩。</p>
+          <p>海和雪看起來隔得很遠，教的其實是同一件事：別怕，慢一點，身體會記住。</p>
+          <p>所以我們的滑雪教練會說中文、會說英文，也特別會帶初學者、孩子和一家人——因為整個夏天，他們都在海邊陪著同樣緊張的人。</p>
+          <p>從沖繩潛水到北海道滑雪，雙板、單板、私人課程、雪場包車，我們替你一次安排好。</p>
+        </div>
+      </section>
+
+      <!-- 商品一：滑雪课程 -->
+      <section id="lessons">
+        <p class="eyebrow">商品一</p>
+        <h2>滑雪課程</h2>
+        <p class="lead">中文和英文教練授課，可選全日課程、半日課程，或由教練帶滑的導滑服務。以下雪場均可安排：</p>
+
+        <div class="resorts">
+          <div class="resort">
+            <div class="cn">二世谷</div>
+            <div class="tag">世界級粉雪</div>
+          </div>
+          <div class="resort">
+            <div class="cn">富良野</div>
+            <div class="tag">雪道長 · 適合進階</div>
+          </div>
+          <div class="resort">
+            <div class="cn">札幌國際</div>
+            <div class="tag">離札幌市區近</div>
+          </div>
+          <div class="resort">
+            <div class="cn">星野度假村</div>
+            <div class="tag">度假村一體</div>
+          </div>
+          <div class="resort">
+            <div class="cn">小樽</div>
+            <div class="tag">滑雪 + 小樽觀光</div>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <img src="/images/hokkaido/ski-02.jpg" alt="山頂與雪道" loading="lazy" />
+          <img src="/images/hokkaido/ski-03.jpg" alt="晴天的雪道與纜車" loading="lazy" />
+          <img src="/images/hokkaido/ski-04.jpg" alt="雪道盡頭的羊蹄山" loading="lazy" />
+          <img src="/images/hokkaido/ski-05.jpg" alt="俯瞰雪場的雪道" loading="lazy" />
+          <img src="/images/hokkaido/ski-06.jpg" alt="從山頂遠眺湖面" loading="lazy" />
+          <img src="/images/hokkaido/ski-07.jpg" alt="樹林間的粉雪" loading="lazy" />
+        </div>
+        <p class="gallery-cap">教練實拍 · 北海道的雪道與羊蹄山</p>
+      </section>
+
+      <!-- 课程价格 -->
+      <section>
+        <p class="eyebrow">價格表</p>
+        <h2>課程價格（2026–27 雪季 · 日圓）</h2>
+
+        <div class="price-card">
+          <div class="price-head head-peak">
+            <span class="name">特別旺季</span>
+            <span class="dates">12月18日 – 12月31日、春節前後 5 天（2027年2月1日 – 2月11日）</span>
+          </div>
+          <div class="price-rows">
+            <div class="prow">
+              <div class="course">
+                <div class="cname">全日課程</div>
+                <div class="ctime">6 小時（5 小時教學 + 1 小時休息）</div>
+              </div>
+              <div class="price">92,000 <small>日圓</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">半日課程</div>
+                <div class="ctime">3 小時</div>
+              </div>
+              <div class="price">62,000 <small>日圓</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">導滑</div>
+                <div class="ctime">6 小時</div>
+              </div>
+              <div class="price">92,000 <small>日圓</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-head head-high">
+            <span class="name">旺季</span>
+            <span class="dates">12月15日 – 2月28日</span>
+          </div>
+          <div class="price-rows">
+            <div class="prow">
+              <div class="course">
+                <div class="cname">全日課程</div>
+                <div class="ctime">6 小時（5 小時教學 + 1 小時休息）</div>
+              </div>
+              <div class="price">87,000 <small>日圓</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">半日課程</div>
+                <div class="ctime">3 小時</div>
+              </div>
+              <div class="price">62,000 <small>日圓</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">導滑</div>
+                <div class="ctime">6 小時</div>
+              </div>
+              <div class="price">87,000 <small>日圓</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-head head-low">
+            <span class="name">淡季</span>
+            <span class="dates">3月1日 – 雪季結束</span>
+          </div>
+          <div class="price-rows">
+            <div class="prow">
+              <div class="course">
+                <div class="cname">全日課程</div>
+                <div class="ctime">6 小時（5 小時教學 + 1 小時休息）</div>
+              </div>
+              <div class="price">77,000 <small>日圓</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">半日課程</div>
+                <div class="ctime">3 小時</div>
+              </div>
+              <div class="price">57,000 <small>日圓</small></div>
+            </div>
+            <div class="prow">
+              <div class="course">
+                <div class="cname">導滑</div>
+                <div class="ctime">6 小時</div>
+              </div>
+              <div class="price">77,000 <small>日圓</small></div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="price-notes">
+          <li>以上價格為 <span class="hot">1–2 位</span> 的費用。</li>
+          <li>每增加 1 位，加收 <span class="hot">5,000 日圓</span>。</li>
+          <li>以上是教練費。纜車票、雪具租賃、保險、餐飲和交通需自理。</li>
+          <li>雪具建議在雪場租賃；需要的話，教練也可以協助另外安排，費用另計。</li>
+          <li>雙板、單板都可以安排。</li>
+          <li>導滑：教練帶你滑、帶你認雪道，不做教學。</li>
+        </ul>
+      </section>
+
+      <!-- 参加条件 -->
+      <section>
+        <p class="eyebrow">參加條件</p>
+        <h2>誰可以參加</h2>
+        <div class="card">
+          <ul class="plain">
+            <li>未滿 3 歲暫不接待。</li>
+            <li>未滿 6 歲需家長陪同，或在附近隨叫隨到。</li>
+            <li>沒有年齡上限，身體狀況適合滑雪即可。</li>
+            <li>年齡以上課當天為準。</li>
+            <li>集合地點按你的住處和雪場商量確定。</li>
+            <li>不設最晚預訂期限，臨時預約我們也會盡力安排，但旺季教練可能已約滿。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 付款与取消 -->
+      <section id="terms">
+        <p class="eyebrow">付款與取消</p>
+        <h2>付款方式與取消規定</h2>
+        <div class="two">
+          <div class="card">
+            <h3>付款方式</h3>
+            <ul class="plain">
+              <li>預約時用信用卡做預授權佔位：只凍結額度，不扣款。預授權完成後，我們才為你確認教練檔期。</li>
+              <li>課程費在上課當天以日圓現金直接付給教練。</li>
+              <li>上完課當天解除凍結。</li>
+              <li>上課前 28 天以上預約的，我們先登記你的需求，進入 28 天後發送預授權連結。請在收到連結後 48 小時內完成，完成後預約才成立。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>取消規定</h3>
+            <ul class="plain">
+              <li>上課 25 天前取消：免費。</li>
+              <li>上課前 24 天至 11 天取消：收取課程費的 50%。</li>
+              <li>上課前 10 天以內取消或未到場：收取課程費的 100%。</li>
+              <li>取消費從預授權中扣除。</li>
+              <li>纜車因設施或天氣原因全部無法開放時：不收取任何費用，預授權全額解除。</li>
+              <li>天氣不佳但仍有纜車開放時：課程照常進行，取消按上面的規定處理。</li>
+              <li>因教練原因當天無法上課且沒有替補教練時：不收取任何費用。機票、住宿等其他損失不在我們的負責範圍內。</li>
+              <li>生病、航班取消等個人原因：按上面的取消規定處理，建議自行購買旅行保險。</li>
+              <li>改期視為取消後重新預約。</li>
+              <li>遲到時，課程時間不順延。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 商品二：包车 -->
+      <section id="car">
+        <p class="eyebrow">商品二</p>
+        <h2>北海道包車</h2>
+        <p class="lead">滑雪行程最怕的就是交通。包車把接送和遊覽一次解決，行李、雪具都能隨車走。</p>
+
+        <div class="car-banner">
+          <div class="big">🚐</div>
+          <div class="txt">
+            <h3>依行程訂製</h3>
+            <p>包車價格按日期、路線和車型確認，不設固定價目。把行程發給我們，確認後報價。</p>
+            <span class="ask">價格按行程確認 · 歡迎詢價</span>
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <div class="ico">🎿</div>
+            <h3>雪場接送</h3>
+            <p>飯店 ↔ 二世谷、富良野、札幌國際、星野度假村、小樽各雪場，往返接送。</p>
+          </div>
+          <div class="card">
+            <div class="ico">✈️</div>
+            <h3>機場接送</h3>
+            <p>新千歲機場接機 / 送機，直達飯店或雪場，不用拖著行李轉乘電車。</p>
+          </div>
+          <div class="card">
+            <div class="ico">🗺️</div>
+            <h3>一日遊包車</h3>
+            <p>札幌、小樽、富良野等地一日往返，路線按你的興趣排。</p>
+          </div>
+          <div class="card">
+            <div class="ico">🧳</div>
+            <h3>多日遊包車</h3>
+            <p>滑雪 + 觀光多日行程，全程一輛車跟到底，換飯店不換車。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 预订流程 -->
+      <section>
+        <p class="eyebrow">預訂流程</p>
+        <h2>怎麼預訂</h2>
+        <div class="steps">
+          <div class="step">
+            <span class="num">1</span>
+            <h3>告訴我們行程</h3>
+            <p>希望日期、雪場、人數、每位的年齡和滑雪程度、雙板還是單板，以及是否需要包車接送。</p>
+          </div>
+          <div class="step">
+            <span class="num">2</span>
+            <h3>確認空位與價格</h3>
+            <p>我們核對教練檔期和車輛安排後，回覆課程安排與最終金額。</p>
+          </div>
+          <div class="step">
+            <span class="num">3</span>
+            <h3>收到確認即完成</h3>
+            <p>確認內容無誤後，用信用卡做預授權佔位（只凍結不扣款）。預授權完成後，我們為你確認教練，並告知集合地點和注意事項。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 联系我们 -->
+      <section id="contact">
+        <p class="eyebrow">聯絡方式</p>
+        <h2>聯絡我們</h2>
+        <div class="contact">
+          <div class="btns">
+            <a class="btn-wa" href="https://wa.me/817089523968">WhatsApp 諮詢</a>
+            <a class="btn-mail" href="mailto:info@nice.okinawa">info@nice.okinawa</a>
+          </div>
+          <p>請告訴我們：希望日期、雪場、人數、每位的年齡和滑雪程度、雙板還是單板、是否需要包車。</p>
+        </div>
+      </section>
+
+      <footer>
+        <p><a href="/zh-TW/">返回活動首頁</a></p>
+        <p class="series">北海道滑雪 · 2026–27 雪季</p>
+        <p>滑雪課程最終金額以確認時為準。包車價格按行程確認。</p>
+        <p>預約安排與中英文客服：CATALINA JAPAN K.K.（沖繩那霸）</p>
+        <p>滑雪課程由合作的當地教練提供，包車由合作的包車公司提供。</p>
+        <p>照片由合作教練拍攝提供</p>
+      </footer>
+
+    </div>
+  </body>
+</html>
