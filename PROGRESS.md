@@ -1,3 +1,4 @@
+HB-499：现有llms.txt补北海道滑雪条目；四页补Service JSON-LD、x-default改英文、简体lang统一zh-Hans。正文、样式及其余源码字节不变，四页各5条互指及1段JSON解析通过。
 T0705-08 design tokens synced to RULES.md; no existing page styles changed.
 T0705-04 merged T0705-04/07/08 wan-rules PRs; main is on WAN constitution v1.2 and design tokens, pending tag v2026.07.05-wan-rules-v1.2.
 T0705-04 tag v2026.07.05-wan-rules-v1.2 pushed; main check_wan_constitution.sh PASS.
