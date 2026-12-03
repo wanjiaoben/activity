@@ -18,3 +18,5 @@ HB-443（2026-11-28，B内容）：仅将公司成立年份改2015，英文estab
 HB-496（2026-12-01，B内容）：新增北海道滑雪简繁英韩静态页面及四语首页入口，复用原稿7张照片，按12:27韩文定稿16条及年龄修订，补SEO/站点地图。预览待Wan验收，未上线；支付、权益、学习记录及预授权程序均未改。
 
 BR-2026-065: Add approved Sapporo Ski Shuttle news card to Simplified/Traditional Chinese, Japanese and English homepages, linking to main-site full articles; reuse existing card styles, no image/program change.
+
+BR-2026-067: Add approved Niseko early-season news cards to four language homepages; links to exact approved main-site articles. Wan 2026-12-03 BR-2026-067 发吧.
