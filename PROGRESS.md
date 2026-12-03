@@ -18,3 +18,5 @@ HB-443（2026-11-28，B内容）：仅将公司成立年份改2015，英文estab
 HB-496（2026-12-01，B内容）：新增北海道滑雪简繁英韩静态页面及四语首页入口，复用原稿7张照片，按12:27韩文定稿16条及年龄修订，补SEO/站点地图。预览待Wan验收，未上线；支付、权益、学习记录及预授权程序均未改。
 
 BR-2026-065: Add approved Sapporo Ski Shuttle news card to Simplified/Traditional Chinese, Japanese and English homepages, linking to main-site full articles; reuse existing card styles, no image/program change.
+
+HB-500 2026-12-03: simplified homepage preview follows E v2/HB-502 design. Existing language and ski pages unchanged. Static news list reuses latest four published travel articles. content/home/copy.csv reserves16 language columns, zh-Hans only; no generator added because legacy GitHub Pages has no build. No production release. Browser390/desktop QA pending environment recovery.
