@@ -20,3 +20,5 @@ HB-496（2026-12-01，B内容）：新增北海道滑雪简繁英韩静态页面
 BR-2026-065: Add approved Sapporo Ski Shuttle news card to Simplified/Traditional Chinese, Japanese and English homepages, linking to main-site full articles; reuse existing card styles, no image/program change.
 
 BR-2026-067: Add approved Niseko early-season news cards to four language homepages; links to exact approved main-site articles. Wan 2026-12-03 BR-2026-067 发吧.
+
+HB-538 / HB-500: publish approved simplified homepage (Wan “500 过”), preserving BR-2026-067 latest news. Other languages/ski/payment unchanged. Approved source a694c7e; rollback pre-release 6726baca30c0cd81908556adf5df58cbd0d311f2.
