@@ -17,3 +17,6 @@ Carro privativo com motorista + organização de viagem no Japão — https://ac
 Homepage (zh-TW): https://activity.nice.okinawa/zh-TW/ — 從沖繩出發，探索日本。 扎根沖繩的旅遊安排窗口：沖繩浮潛、海釣包船、高爾夫、租車包車，北海道滑雪，翻譯同行與客製行程。用 WhatsApp 告訴我們日期和人數。
 Homepage (en): https://activity.nice.okinawa/en/ — From Okinawa, explore Japan. A travel arrangement desk based in Okinawa: snorkeling, fishing charters, golf, rental cars and private cars with a driver in Okinawa, skiing in Hokkaido, translation and on-site support, and custom itineraries. Tell us your dates and group size on WhatsApp.
 Homepage (ja): https://activity.nice.okinawa/ja/ — 沖縄から、日本を旅する。 沖縄を拠点とする旅行手配の窓口です。沖縄のシュノーケリング、貸切船の海釣り、ゴルフ、レンタカー・貸切車、北海道のスキー、通訳・同行、オーダーメイドの旅程に対応します。WhatsAppで日程と人数をお知らせください。
+
+Homepage (ko): https://activity.nice.okinawa/ko/ — 오키나와에서 출발해, 일본을 여행하다. 오키나와를 거점으로 여행 예약과 일정을 도와드립니다. 오키나와 스노클링, 바다낚시 배 대절, 골프, 렌터카 및 기사 포함 차량 대절, 홋카이도 스키, 통역·동행 지원, 맞춤 여행 일정을 안내합니다. WhatsApp으로 여행 날짜와 인원을 알려 주세요.
+Homepage (th): https://activity.nice.okinawa/th/ — ออกเดินทางจากโอกินาวา เที่ยวญี่ปุ่น เราช่วยประสานงานและจัดการจองบริการท่องเที่ยว โดยมีโอกินาวาเป็นฐาน ไม่ว่าจะเป็นดำน้ำตื้น เหมาเรือตกปลาทะเล กอล์ฟ รถเช่าและรถเหมาพร้อมคนขับในโอกินาวา เล่นสกีที่ฮอกไกโด บริการล่ามและประสานงานหน้างาน รวมถึงจัดทริปตามความต้องการ แจ้งวันเดินทางและจำนวนคนให้เราทราบทาง WhatsApp
