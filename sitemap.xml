@@ -124,4 +124,28 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://activity.nice.okinawa/charter/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://activity.nice.okinawa/charter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://activity.nice.okinawa/en/charter/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://activity.nice.okinawa/pt-BR/charter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://activity.nice.okinawa/en/charter/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://activity.nice.okinawa/en/charter/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://activity.nice.okinawa/charter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://activity.nice.okinawa/en/charter/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://activity.nice.okinawa/pt-BR/charter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://activity.nice.okinawa/en/charter/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://activity.nice.okinawa/pt-BR/charter/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://activity.nice.okinawa/charter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://activity.nice.okinawa/en/charter/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://activity.nice.okinawa/pt-BR/charter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://activity.nice.okinawa/en/charter/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
 </urlset>

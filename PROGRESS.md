@@ -24,3 +24,5 @@ BR-2026-067: Add approved Niseko early-season news cards to four language homepa
 HB-538 / HB-500: publish approved simplified homepage (Wan “500 过”), preserving BR-2026-067 latest news. Other languages/ski/payment unchanged. Approved source a694c7e; rollback pre-release 6726baca30c0cd81908556adf5df58cbd0d311f2.
 
 HB-545: Simplified /charter/ page candidate matches approved HB-510 copy and design structure; public preview only, no production release. EN/PT disabled pending approved translations. Existing homepage/ski untouched.
+
+HB-545 v2 (2026-12-03): Approved Chinese charter page plus exact reviewed English/pt-BR translations; linked language navigation, canonical/hreflang/sitemap/llms and Chinese homepage custom-itinerary href. Chinese body, other homepage content and all ski pages unchanged.
