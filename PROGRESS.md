@@ -26,3 +26,8 @@ HB-538 / HB-500: publish approved simplified homepage (Wan “500 过”), prese
 HB-545: Simplified /charter/ page candidate matches approved HB-510 copy and design structure; public preview only, no production release. EN/PT disabled pending approved translations. Existing homepage/ski untouched.
 
 HB-545 v2 (2026-12-03): Approved Chinese charter page plus exact reviewed English/pt-BR translations; linked language navigation, canonical/hreflang/sitemap/llms and Chinese homepage custom-itinerary href. Chinese body, other homepage content and all ski pages unchanged.
+
+HB-563（2026-12-03）：繁英日首页沿用简体新首页布局，繁英照HB-539文档+E改定、日语照E及明确允许保留的现网卡说明；同步SEO/sitemap/llms，其他语言首页/包车/滑雪/支付不改。现有定时监控仅简体一项，无三语旧期望可替换；三语标题定向核验。Mini锁屏，待真实浏览器验收后按原批准上线。
+HB-563检查补充：原三语六张卡图/images/{snorkel,fishing,golf,rental,translation,usedcars}.jpg均404。候选按E保留旧路径，未擅换图片，不能发布；待克劳德指定改用简体母版图或其他图，Mini解锁后实点。现有site-activity-home定时green/0，无三语检查配置。
+
+HB-563 2026-12-03 19:33 JST：按N18:36统一三语首页首屏/卡图为简体现网对应图；不新增巡检，邮件只核mailto，准备依原授权独立上线。
