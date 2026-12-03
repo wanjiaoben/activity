@@ -22,3 +22,5 @@ BR-2026-065: Add approved Sapporo Ski Shuttle news card to Simplified/Traditiona
 BR-2026-067: Add approved Niseko early-season news cards to four language homepages; links to exact approved main-site articles. Wan 2026-12-03 BR-2026-067 发吧.
 
 HB-538 / HB-500: publish approved simplified homepage (Wan “500 过”), preserving BR-2026-067 latest news. Other languages/ski/payment unchanged. Approved source a694c7e; rollback pre-release 6726baca30c0cd81908556adf5df58cbd0d311f2.
+
+HB-545: Simplified /charter/ page candidate matches approved HB-510 copy and design structure; public preview only, no production release. EN/PT disabled pending approved translations. Existing homepage/ski untouched.
