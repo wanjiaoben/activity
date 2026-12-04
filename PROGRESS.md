@@ -33,3 +33,5 @@ HB-563检查补充：原三语六张卡图/images/{snorkel,fishing,golf,rental,t
 HB-563 2026-12-03 19:33 JST：按N18:36统一三语首页首屏/卡图为简体现网对应图；不新增巡检，邮件只核mailto，准备依原授权独立上线。
 
 - HB-567 — 韩泰首页逐字采用 HB-564 N 定稿，复用简体版式与图片，保留其他语言正文。
+
+BR-2026-069: Add approved v2 Sapporo Teine news to four existing homepage lists. Wan 2026-12-04 本对话「发吧 两个新闻稿」; no program or other page changes.
