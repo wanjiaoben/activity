@@ -37,3 +37,5 @@ HB-563 2026-12-03 19:33 JST：按N18:36统一三语首页首屏/卡图为简体�
 BR-2026-069: Add approved v2 Sapporo Teine news to four existing homepage lists. Wan 2026-12-04 本对话「发吧 两个新闻稿」; no program or other page changes.
 
 BR-2026-073: Add Rusutsu three-mountain news to four existing homepage lists (HB-699); no program or other page changes.
+
+HB-731/HB-733 (BR-2026-074/076): Add Chatan Liner and Niseko night-skiing news to four existing homepage lists; Wan 2026-12-10「1,2,3 上新闻稿」; no program or other page changes.
