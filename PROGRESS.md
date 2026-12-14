@@ -39,3 +39,6 @@ BR-2026-069: Add approved v2 Sapporo Teine news to four existing homepage lists.
 BR-2026-073: Add Rusutsu three-mountain news to four existing homepage lists (HB-699); no program or other page changes.
 
 HB-731/HB-733 (BR-2026-074/076): Add Chatan Liner and Niseko night-skiing news to four existing homepage lists; Wan 2026-12-10「1,2,3 上新闻稿」; no program or other page changes.
+
+
+BR-2026-080 · 2026-12-14：已审定二世古安全新闻及既有入口候选；保留历史公告日期，临发核第3号仍场外关闭。仅内容，无程序/支付/预授权变更，待公网核验。
