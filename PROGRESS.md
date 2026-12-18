@@ -49,3 +49,4 @@ BR-2026-081 · 2026-12-14：已审定札幌共乘/滑雪巴士新闻及既有卡
 HB-848 (2026-12-17): B content. Approved four-language news BR-2026-089–092 for this site’s assigned subset; Claude second review passed in HB-848 v1. Wan「新闻稿两条和灵感两条都上」. Exact approved body/title/byline/source; existing news retained; no runtime/payment/customer-data change. Publication pending verification.
 
 - HB-889 | 2026-12-18 | 内容候选完成，待 Wan 本行批准；未上线。检查与回退见 /Users/jiajia/repos/HB-889/REPORT.md。
+HB-890 (2026-12-18): B content. Approved BR-2026-094–097 assigned subset, four languages. Wan「2345上新闻」; Claude HB-890 v1 reviewed exact Docs and authorized direct publication. Existing news retained; no program/payment/booking/entitlement/mail change. Publication pending verification.
