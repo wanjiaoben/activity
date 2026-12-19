@@ -50,3 +50,7 @@ HB-848 (2026-12-17): B content. Approved four-language news BR-2026-089–092 fo
 
 - HB-889 | 2026-12-18 | 内容候选完成，待 Wan 本行批准；未上线。检查与回退见 /Users/jiajia/repos/HB-889/REPORT.md。
 HB-890 (2026-12-18): B content. Approved BR-2026-094–097 assigned subset, four languages. Wan「2345上新闻」; Claude HB-890 v1 reviewed exact Docs and authorized direct publication. Existing news retained; no program/payment/booking/entitlement/mail change. Publication pending verification.
+
+HB-931 (2026-12-19): B content. Approved BR-2026-099–103 assigned subset in four languages; exact reviewed Docs. BR-098 withheld after newer JMA warning-criteria notice. Existing news retained; no program/payment/booking/entitlement/mail changes. Publication pending verification.
+
+HB-931 (2026-12-19): Wan explicitly approved PR126/46/58/682 and BR-2026-098 original text on main and Activity. Added four-language BR098 without rewriting; prior hold superseded. No program or existing news changes.
