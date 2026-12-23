@@ -58,3 +58,5 @@ HB-931 (2026-12-19): Wan explicitly approved PR126/46/58/682 and BR-2026-098 ori
 HB-935 (2026-12-20): B content. Three assigned reviewed articles in four languages, only handoff-specified date/timezone/approval/hotel corrections. Existing news and programs retained. Main news index used; homepage 100-item cap unchanged. Publication pending verification.
 
 HB-980 (2026-12-22): B content. Added the reviewed BR-2026-086 Naha Airport year-end parking entry in four languages; official notice rechecked, unchanged. Replaces draft PR41. No program or existing news changes.
+
+BR-2026-108/109/111/112/113 · 2026-12-23：旅行资讯列表加五条四语入口，正文在主站；只加列表行，回退撤本PR。
