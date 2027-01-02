@@ -152,4 +152,18 @@
     <loc>https://activity.nice.okinawa/en/okinawa-chauffeur-service/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
+  <url>
+    <loc>https://activity.nice.okinawa/enquiry/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://activity.nice.okinawa/enquiry/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://activity.nice.okinawa/en/enquiry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://activity.nice.okinawa/en/enquiry/"/>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://activity.nice.okinawa/en/enquiry/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://activity.nice.okinawa/enquiry/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://activity.nice.okinawa/en/enquiry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://activity.nice.okinawa/en/enquiry/"/>
+    <lastmod>2027-01-02</lastmod>
+  </url>
 </urlset>
